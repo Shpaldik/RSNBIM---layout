@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+:root{
+    --blue-color: rgba(19, 107, 251, 1);
+    --gray-color: rgba(239, 239, 239, 1);
+    --white-gray-color: rgba(247, 247, 247, 1);
+    --light-green-color: rgba(172, 237, 199, 1);
+    --dark-green-color: rgba(38, 201, 117, 1);
+    --unactive-color: rgba(247, 247, 247, 1);
+    --ava-color: rgba(238, 240, 239, 1);
+    --gray-black-text: rgba(177, 177, 177, 1);
+
+    --gray-light: rgba(240, 240, 240, 1); 
+    --gray-medium: rgba(230, 230, 230, 1);
+}
+
+@font-face {
+  font-family: 'Montserrat';
+  src: url('./Montserrat/Montserrat-Regular.otf');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Montserrat';
+  src: url('./Montserrat/Montserrat-Bold.otf');
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Montserrat';
+  src: url('./Montserrat/Montserrat-Italic.otf');
+  font-weight: 400;
+  font-style: italic;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 400;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+}
+
+p, li, a, label, input, textarea, button {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 400;
+}
+
+span{
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+}
+
+em, i {
+  font-style: italic;
+}
